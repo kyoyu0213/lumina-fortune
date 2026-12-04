@@ -52,6 +52,7 @@ const TITLES: Record<string, string> = {
   "tokinomajyonokurou.png": "時の魔女の苦労",
   "morinomajyonokurou3.png": "森の魔女の苦労みたび",
   "sironomajyonokokoronokoe6.png": "白の魔女の心の声6",
+  "santahenotegami.png": "サンタへの手紙",
 };
 
 type MangaItem = {
@@ -69,9 +70,12 @@ function readPngSize(buffer: Buffer): { width: number; height: number } {
   return { width: 1200, height: 1400 };
 }
 
-// 丸囲み数字（①②③…）。20件を超えたら "(n)" で表記。
+// 丸囲み数字（①②③…㊿）。50件を超えたら "(n)" で表記。
 function circledNumber(n: number): string {
-  return n >= 1 && n <= 20 ? String.fromCodePoint(0x2460 + (n - 1)) : `(${n})`;
+  if (n >= 1 && n <= 20) return String.fromCodePoint(0x2460 + (n - 1));
+  if (n <= 35) return String.fromCodePoint(0x3251 + (n - 21));
+  if (n <= 50) return String.fromCodePoint(0x32b1 + (n - 36));
+  return `(${n})`;
 }
 
 function loadMangaList(): MangaItem[] {
