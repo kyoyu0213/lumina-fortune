@@ -13,6 +13,13 @@ import { A8Banner } from "@/components/columns/a8-banner";
 import { FukuenCtaSection } from "@/components/fukuen-cta-section";
 
 const RELATED_COLUMNS: Record<string, { slug: string; title: string }[]> = {
+  "tsukiatteru-sabishii": [
+    { slug: "taisetsu-ni-sareteinai", title: "「大切にされていない」と感じたとき、本当に足りないのは彼の愛情ですか？" },
+    { slug: "shiawase-nanoni-fuan", title: "幸せなはずなのに不安──その気持ちの正体と、自分をゆるす5つの視点" },
+    { slug: "kenntaiki-norikoeru", title: "倦怠期は「終わり」ではなく「始まり」──二人の関係が深まる5つのヒント" },
+    { slug: "motto-nakayoku", title: "彼ともっと仲良くなる5つの習慣｜付き合っているからこそ大切にしたいこと" },
+    { slug: "kenka-nakanaori", title: "彼氏との喧嘩のあと、上手に仲直りするための5つのステップ" },
+  ],
   "wakare-danjo-shinri": [
     { slug: "motokare-kimochi", title: "元彼の気持ち——別れた後も気になるあの人は、今なにを想っているのか" },
     { slug: "kidoku-yoru", title: "既読がつかない夜に読んでほしい話" },
@@ -1996,7 +2003,7 @@ export default async function ColumnDetailPage({ params }: PageProps) {
               </LuminaLinkButton>
             </div>
           )}
-          {(slug === "dekiai-sareru-josei" || slug === "aishou-couple" || slug === "kenntaiki-norikoeru" || slug === "suuhijutsu-aishou" || slug === "numerology-aisho-81" || slug === "kaiwa-wadai" || slug === "motto-nakayoku" || slug === "matching-app" || slug === "kokuhaku-mayou") && (
+          {(slug === "tsukiatteru-sabishii" || slug === "dekiai-sareru-josei" || slug === "aishou-couple" || slug === "kenntaiki-norikoeru" || slug === "suuhijutsu-aishou" || slug === "numerology-aisho-81" || slug === "kaiwa-wadai" || slug === "motto-nakayoku" || slug === "matching-app" || slug === "kokuhaku-mayou") && (
             <div className="mt-5 flex flex-col items-center gap-3 sm:flex-row sm:justify-center">
               <LuminaLinkButton href="/compatibility" tone="primary" className="px-5">
                 ふたりの相性を見てみる（相性占い）
