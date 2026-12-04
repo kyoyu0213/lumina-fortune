@@ -11,11 +11,12 @@ import {
   makeVisitorKey,
   type VisitStreakRecord,
 } from "@/lib/visit-streak";
+import { getMonthlyWallpaperSrc } from "@/lib/monthly-wallpapers";
 
 const PROFILE_STORAGE_KEY = "lumina_profile";
-const MONTHLY_WALLPAPER_SRC = "/matiuke/gentei/20260804.png";
 
 export function WallpapersClient() {
+  const wallpaperSrc = getMonthlyWallpaperSrc();
   const [record, setRecord] = useState<VisitStreakRecord | null>(null);
   const [notice, setNotice] = useState("");
 
@@ -96,10 +97,10 @@ export function WallpapersClient() {
         <div className={`relative mx-auto max-w-[260px] overflow-hidden rounded-2xl border border-[#dfd2bc]/78 ${unlocked ? "" : "pointer-events-none"}`}>
           <div className={unlocked ? "" : "blur-sm brightness-90"}>
             <Image
-              src={MONTHLY_WALLPAPER_SRC}
+              src={wallpaperSrc}
               alt="今月の待ち受けプレビュー"
-              width={520}
-              height={1040}
+              width={941}
+              height={1672}
               className="h-auto w-full"
               priority
             />
@@ -113,7 +114,7 @@ export function WallpapersClient() {
 
         {unlocked ? (
           <a
-            href={MONTHLY_WALLPAPER_SRC}
+            href={wallpaperSrc}
             download
             className="mx-auto mt-3 inline-flex min-h-9 items-center justify-center rounded-full border border-[#baa98d]/72 bg-[#fdf8ee] px-4 py-1.5 text-sm font-medium text-[#6f6556] transition hover:bg-[#fffaf0]"
           >
