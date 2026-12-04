@@ -7,6 +7,7 @@ import Link from "next/link";
 
 import { SpecialOccasionCard } from "@/components/special-occasion-card";
 import { listColumnArticles } from "@/lib/columns";
+import { isSectionRecentlyUpdated } from "@/lib/section-updates";
 import { BRAND } from "@/lib/brand";
 import { trackEvent } from "@/lib/analytics/track";
 import { getInitialBirthdate } from "@/lib/profile/getProfile";
@@ -123,9 +124,9 @@ const recordsSection: SectionGroup = {
     { title: "ルミナの鑑定書", description: "恋に迷った夜に読む、小さな魔法の本たち", href: "/library/kanteisho", ctaLabel: "" },
     { title: "羽根ペンの部屋（コラム）", description: "心を落ち着ける読み物", href: "/columns", ctaLabel: "" },
     { title: "光の待ち受け", description: "静かな光を受け取る待ち受け", href: "/lucky-wallpapers", ctaLabel: "" },
-    { title: "月灯りの間", description: "限定動画を公開", href: "/library/limited-video", ctaLabel: "", isNew: true },
+    { title: "月灯りの間", description: "限定動画を公開", href: "/library/limited-video", ctaLabel: "" },
     { title: "魔女たちの日常", description: "白の庭に暮らす魔女たちの、小さな物語", href: "/manga", ctaLabel: "" },
-    { title: "羽根の広場", description: "今日も鳥たちが集まって、おしゃべりをしている。", href: "/manga/birds", ctaLabel: "", isNew: true },
+    { title: "羽根の広場", description: "今日も鳥たちが集まって、おしゃべりをしている。", href: "/manga/birds", ctaLabel: "" },
   ],
 };
 
@@ -334,7 +335,7 @@ function NavigationCardItem({ item, featured = false, compact = false }: { item:
             : "border-[#e6dbc8]/85 bg-white/60"
         }`}
       >
-        {item.isNew ? (
+        {item.isNew || isSectionRecentlyUpdated(item.href) ? (
           <span className="absolute -right-1.5 -top-1.5 z-10 inline-flex items-center rounded-full border border-white/70 bg-[linear-gradient(135deg,#e3b85a,#c1a062)] px-2 py-0.5 text-[10px] font-bold tracking-[0.06em] text-white shadow-[0_5px_12px_-4px_rgba(150,110,40,0.7)]">
             NEW!
           </span>
