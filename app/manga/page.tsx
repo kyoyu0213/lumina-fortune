@@ -53,6 +53,7 @@ const TITLES: Record<string, string> = {
   "morinomajyonokurou3.png": "森の魔女の苦労みたび",
   "sironomajyonokokoronokoe6.png": "白の魔女の心の声6",
   "santahenotegami.png": "サンタへの手紙",
+  "nenmatsunoosouji.png": "年末の大掃除",
 };
 
 type MangaItem = {
