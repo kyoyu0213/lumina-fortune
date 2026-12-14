@@ -13,6 +13,13 @@ import { A8Banner } from "@/components/columns/a8-banner";
 import { FukuenCtaSection } from "@/components/fukuen-cta-section";
 
 const RELATED_COLUMNS: Record<string, { slug: string; title: string }[]> = {
+  "nenmatsu-motokare": [
+    { slug: "motokare-kimochi", title: "元彼の気持ち——別れた後も気になるあの人は、今なにを想っているのか" },
+    { slug: "wakare-danjo-shinri", title: "別れた後の気持ちの変化——男女ですれ違う「悲しみのタイミング」と、復縁の可能性" },
+    { slug: "jibun-kara-futta-koukai", title: "自分から別れたのに後悔してる──その気持ちには、ちゃんと意味がある" },
+    { slug: "fukuen-shitai", title: "復縁したいあなたへ──諦められないその気持ちは、まだ終わっていない恋の証拠です" },
+    { slug: "christmas-aseri", title: "クリスマスが近づくと恋に焦ってしまう理由5つ｜12月に心が急かされる夜に読んでほしい" },
+  ],
   "christmas-aseri": [
     { slug: "kataomoi-nagai", title: "片思いが長い人に共通する5つのこと｜動けないあなたへ、ルミナからの手紙" },
     { slug: "renai-tenki", title: "恋愛が動く5つのタイミング——止まっているように見える恋にも、転機は来る" },
@@ -2020,7 +2027,7 @@ export default async function ColumnDetailPage({ params }: PageProps) {
               </LuminaLinkButton>
             </div>
           )}
-          {(slug === "motokare-kimochi" || slug === "wakare-danjo-shinri" || slug === "motokare-renraku-zenchou" || slug === "fukuen-couple" || slug === "fukuen-couple") && (
+          {(slug === "nenmatsu-motokare" || slug === "motokare-kimochi" || slug === "wakare-danjo-shinri" || slug === "motokare-renraku-zenchou" || slug === "fukuen-couple" || slug === "fukuen-couple") && (
             <div className="mt-5 flex flex-col items-center gap-3 sm:flex-row sm:justify-center">
               <LuminaLinkButton href="/uranai/fukuen" tone="primary" className="px-5">
                 復縁の可能性を見てみる（復縁占い）
@@ -2033,7 +2040,7 @@ export default async function ColumnDetailPage({ params }: PageProps) {
         </section>
 
         {/* 復縁系コラム：個別鑑定＆noteへの導線 */}
-        {(slug === "motokare-kimochi" || slug === "wakare-danjo-shinri" || slug === "motokare-renraku-zenchou" || slug === "fukuen-couple") && (
+        {(slug === "nenmatsu-motokare" || slug === "motokare-kimochi" || slug === "wakare-danjo-shinri" || slug === "motokare-renraku-zenchou" || slug === "fukuen-couple") && (
           <div className="mb-6">
             <FukuenCtaSection />
           </div>
