@@ -10,7 +10,7 @@ export const NEW_BADGE_DAYS = 7;
  */
 export const SECTION_LAST_UPDATED: Record<string, string> = {
   "/columns": "2026-12-14",
-  "/manga": "2026-12-12",
+  "/manga": "2026-12-15",
   "/manga/birds": "2026-12-13",
 };
 
