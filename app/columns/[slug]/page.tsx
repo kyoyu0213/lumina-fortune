@@ -13,6 +13,13 @@ import { A8Banner } from "@/components/columns/a8-banner";
 import { FukuenCtaSection } from "@/components/fukuen-cta-section";
 
 const RELATED_COLUMNS: Record<string, { slug: string; title: string }[]> = {
+  "kondo-aou-aimai": [
+    { slug: "sukinanoni-renraku-shinai", title: "好きなのに連絡してこない男性は、何を考えているのか" },
+    { slug: "dansei-tsumetaku-naru-riyuu", title: "男性が急に冷たくなる7つの理由──嫌われたわけじゃない。彼の心で起きていること" },
+    { slug: "renraku-matsu", title: "連絡を待つ時間は、無駄じゃない" },
+    { slug: "kataomoi-nagai", title: "片思いが長い人に共通する5つのこと｜動けないあなたへ、ルミナからの手紙" },
+    { slug: "christmas-aseri", title: "クリスマスが近づくと恋に焦ってしまう理由5つ｜12月に心が急かされる夜に読んでほしい" },
+  ],
   "nenmatsu-motokare": [
     { slug: "motokare-kimochi", title: "元彼の気持ち——別れた後も気になるあの人は、今なにを想っているのか" },
     { slug: "wakare-danjo-shinri", title: "別れた後の気持ちの変化——男女ですれ違う「悲しみのタイミング」と、復縁の可能性" },
@@ -1987,7 +1994,7 @@ export default async function ColumnDetailPage({ params }: PageProps) {
               </LuminaLinkButton>
             </div>
           )}
-          {(slug === "kidokumushi-dansei" || slug === "sukinanoni-renraku-shinai" || slug === "honki-koudou" || slug === "toshishita-dansei-honki-sign" || slug === "dansei-tsumetaku-naru-riyuu" || slug === "ishiki-shitemorau" || slug === "myakuari-sign" || slug === "aitai-josei" || slug === "dansei-chinmoku" || slug === "kenka-nakanaori" || slug === "taisetsu-ni-sareteinai" || slug === "shiawase-nanoni-fuan" || slug === "shokuba-renai" || slug === "enkyori-renai" || slug === "first-date" || slug === "umakuiku-hito" || slug === "kawaii-shunkan" || slug === "kidoku-through" || slug === "birthday-present" || slug === "kincho-shinai" || slug === "nagai-kataomoi") && (
+          {(slug === "kondo-aou-aimai" || slug === "kidokumushi-dansei" || slug === "sukinanoni-renraku-shinai" || slug === "honki-koudou" || slug === "toshishita-dansei-honki-sign" || slug === "dansei-tsumetaku-naru-riyuu" || slug === "ishiki-shitemorau" || slug === "myakuari-sign" || slug === "aitai-josei" || slug === "dansei-chinmoku" || slug === "kenka-nakanaori" || slug === "taisetsu-ni-sareteinai" || slug === "shiawase-nanoni-fuan" || slug === "shokuba-renai" || slug === "enkyori-renai" || slug === "first-date" || slug === "umakuiku-hito" || slug === "kawaii-shunkan" || slug === "kidoku-through" || slug === "birthday-present" || slug === "kincho-shinai" || slug === "nagai-kataomoi") && (
             <div className="mt-5 flex flex-col items-center gap-3 sm:flex-row sm:justify-center">
               <LuminaLinkButton href="/uranai/kare-no-kimochi" tone="primary" className="px-5">
                 あの人の本音を読み解く（あの人の気持ち占い）

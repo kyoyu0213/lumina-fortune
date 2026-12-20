@@ -9,7 +9,7 @@ export const NEW_BADGE_DAYS = 7;
  * ここに無いパス、または日付が古いコーナーには NEW! は出ない。
  */
 export const SECTION_LAST_UPDATED: Record<string, string> = {
-  "/columns": "2026-12-14",
+  "/columns": "2026-12-20",
   "/manga": "2026-12-15",
   "/manga/birds": "2026-12-13",
 };
