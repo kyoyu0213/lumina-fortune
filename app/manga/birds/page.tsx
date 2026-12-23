@@ -60,6 +60,7 @@ const TITLES: Record<string, string> = {
   "turinokazaritsuke.png": "ツリーの飾りつけ",
   "yukidarumadukuri.png": "雪だるまづくり",
   "nengajoudukuri.png": "年賀状づくり",
+  "christmasnokutsushita.png": "クリスマスの靴下",
 };
 
 // Windowsの複製ファイル（「〇〇 - コピー.png」）は同じ話が二重に並ぶため除外する。
