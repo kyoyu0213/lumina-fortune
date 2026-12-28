@@ -57,6 +57,7 @@ const TITLES: Record<string, string> = {
   "christmascake.png": "クリスマスケーキ",
   "yuzuyu.png": "ゆず湯",
   "presentkoukan.png": "プレゼント交換",
+  "toshikoshisoba.png": "年越しそば",
 };
 
 type MangaItem = {
