@@ -11,7 +11,7 @@ export const NEW_BADGE_DAYS = 7;
 export const SECTION_LAST_UPDATED: Record<string, string> = {
   "/columns": "2026-12-27",
   "/manga": "2026-12-28",
-  "/manga/birds": "2026-12-23",
+  "/manga/birds": "2026-12-30",
 };
 
 function jstDayIndex(dateKey: string): number {
