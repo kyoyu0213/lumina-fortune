@@ -14,6 +14,7 @@ export const MONTHLY_WALLPAPERS: Record<string, string> = {
   "2026-07": "/matiuke/gentei/20260707.png",
   "2026-08": "/matiuke/gentei/20260804.png",
   "2026-12": "/matiuke/gentei/20261201c.png",
+  "2027-01": "/matiuke/gentei/20270101.png",
 };
 
 export function getJstYearMonth(now = new Date()): string {
