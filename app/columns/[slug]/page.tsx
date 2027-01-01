@@ -13,6 +13,13 @@ import { A8Banner } from "@/components/columns/a8-banner";
 import { FukuenCtaSection } from "@/components/fukuen-cta-section";
 
 const RELATED_COLUMNS: Record<string, { slug: string; title: string }[]> = {
+  "shinnen-koi-negai": [
+    { slug: "hikiyose-negai", title: "引き寄せたい願いがあるあなたへ──想いを現実に近づけるために、今日からできること" },
+    { slug: "negai-kanawanai", title: "願いが叶わないと感じたときに読んでほしい話──それでも、願い続けていい" },
+    { slug: "renaiun-agaru", title: "恋愛運が上がる5つの習慣｜占い師が教える、今日からできること" },
+    { slug: "umakuiku-hito", title: "恋がうまくいく人の5つの共通点｜特別な才能ではなく、小さな心がけ" },
+    { slug: "motto-nakayoku", title: "彼ともっと仲良くなる5つの習慣｜付き合っているからこそ大切にしたいこと" },
+  ],
   "shoukai-shitekurenai": [
     { slug: "taisetsu-ni-sareteinai", title: "「大切にされていない」と感じたとき、本当に足りないのは彼の愛情ですか？" },
     { slug: "honki-koudou", title: "男性が本気で好きな女性にだけ見せる8つの行動——言葉にしない愛情の見つけ方" },
@@ -1998,7 +2005,7 @@ export default async function ColumnDetailPage({ params }: PageProps) {
           <p className="mt-4 text-center text-[1rem] italic leading-[2] text-[#5a4f42]">{affirmation}</p>
 
           {/* CTA buttons integrated */}
-          {(slug === "christmas-aseri" || slug === "kidoku-yoru" || slug === "renraku-matsu" || slug === "unmei-sign" || slug === "unmei-no-hito-sign" || slug === "renai-tenki" || slug === "shitsuren-anata" || slug === "enkyori-aenai-fuan" || slug === "kataomoi-nagai" || slug === "suki-yume") && (
+          {(slug === "shinnen-koi-negai" || slug === "christmas-aseri" || slug === "kidoku-yoru" || slug === "renraku-matsu" || slug === "unmei-sign" || slug === "unmei-no-hito-sign" || slug === "renai-tenki" || slug === "shitsuren-anata" || slug === "enkyori-aenai-fuan" || slug === "kataomoi-nagai" || slug === "suki-yume") && (
             <div className="mt-5 flex flex-col items-center gap-3 sm:flex-row sm:justify-center">
               <LuminaLinkButton href="/uranai/kataomoi" tone="primary" className="px-5">
                 あなたの恋の流れを見てみる（片思い占い）
